@@ -2,3 +2,5 @@
 aiogram==3.34.0
 aiohttp
 beautifulsoup4
+PyMuPDF
+Pillow
